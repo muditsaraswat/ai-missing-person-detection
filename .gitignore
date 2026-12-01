@@ -1,0 +1,42 @@
+
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Biometric data and databases
+app/data/
+*.db
+*.sqlite
+*.sqlite3
+*.json
+
+# Personal photographs
+app/*.jpg
+app/*.jpeg
+app/*.png
+app/*.JPG
+app/*.JPEG
+app/*.PNG
+
+# Scan results
+app/results/
+
+# Video files
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
